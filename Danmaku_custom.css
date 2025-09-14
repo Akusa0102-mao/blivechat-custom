@@ -1,0 +1,170 @@
+/* Transparent background */
+yt-live-chat-renderer,yt-live-chat-ticker-renderer,yt-live-chat-author-chip #author-name {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+yt-live-chat-item-list-renderer #item-scroller {
+  overflow: hidden !important;
+}
+yt-live-chat-interact-message-renderer #content,
+yt-live-chat-text-message-renderer #content,
+yt-live-chat-membership-item-renderer #content {
+  overflow: visible !important;
+}
+yt-live-chat-text-message-renderer a,
+yt-live-chat-membership-item-renderer a {
+  text-decoration: none !important;
+}
+body {
+  overflow: hidden;
+  background-color: rgba(0, 0, 0, 0);
+}
+/* 表情大小 */
+yt-live-chat-text-message-renderer #image-and-message .emoji {
+  height: 30px !important;
+}
+yt-live-chat-text-message-renderer #image-and-message .emoji[id^=official] {
+  height: 30px !important;
+}
+yt-live-chat-text-message-renderer #image-and-message .emoji[id^=room] {
+  height: 30px !important;
+}
+yt-live-chat-text-message-renderer #image-and-message .emoji[id^=upower] {
+  height: 30px !important;
+}
+#image-and-message img[display="block"] {
+  border-radius: 4px;
+}
+#image-and-message img[display="inline"] {
+  height: 30px !important;
+  position: relative;
+  top: 6px;
+  border-radius: 0px;
+}
+#image-and-message img{
+  position: relative;
+  top: 0px;
+}
+#purchase-amount,#chat-medal,yt-live-chat-ticker-renderer,#chat-badges,yt-img-shadow{
+  display:none!Important;
+}
+yt-live-chat-text-message-renderer #chat-medal,yt-live-chat-text-message-renderer #medal-card,yt-live-chat-text-message-renderer #medal-level{
+  border: 0px solid transparent!important;
+  background: transparent!important;
+  background-image: none!important;
+}
+yt-live-chat-paid-message-renderer,
+yt-live-chat-paid-message-renderer #card,
+yt-live-chat-paid-message-renderer #header,
+yt-live-chat-paid-message-renderer #content{
+  border: 0px solid transparent!important;
+  box-shadow: 0px 0px transparent!important;
+  border-radius: 0px!important;
+  margin: 0px 0px!Important;
+  padding: 0px 0px!Important;
+}
+yt-live-chat-text-message-renderer #timestamp,yt-live-chat-paid-message-renderer[price-level="0"] #content{
+  display: flex!Important;
+  visibility: visible!important;
+}
+yt-live-chat-membership-item-renderer,yt-live-chat-membership-item-renderer #card,yt-live-chat-membership-item-renderer #header{
+  background-color: transparent!important;
+  padding: 0px 0px!Important;
+}
+/* 字体 */
+yt-live-chat-membership-item-renderer::after,#timestamp,#header-subtext,#content.yt-live-chat-ticker-paid-message-item-renderer[type="2"]:after,#text,#purchase-amount,#author-name,#message,#medal-name,#medal-level{
+  color:#523e99!important; 
+  font-family: "Cubic 11";
+  font-size: 26px !important;
+  font-weight: 500!Important;
+  word-break: break-all;
+  letter-spacing: 1px;
+  position: relative;
+  z-index:10;
+}
+/* 游客 */
+yt-live-chat-paid-message-renderer #header,yt-live-chat-membership-item-renderer #header,#author-name,yt-live-chat-text-message-renderer yt-live-chat-author-chip{
+  display:none!Important;
+}
+yt-live-chat-membership-item-renderer,yt-live-chat-text-message-renderer {
+  padding: 5px 10px 5px 40px!Important;
+  background-color:#fdf1fd;
+  position: relative;
+}
+yt-live-chat-membership-item-renderer::before,yt-live-chat-paid-message-renderer #content::before,yt-live-chat-text-message-renderer::before{
+  content: "";
+  width: 18px;
+  height:  18px;
+  border: 0px solid #000000;
+  background-color:#4d7ae6;
+  position:absolute;
+  top: 10px;
+  left: 10px;
+}
+yt-live-chat-paid-message-renderer #content{
+  min-height: 30px!Important;
+  padding: 5px 10px 5px 40px!Important;
+  position: relative;
+}
+yt-live-chat-paid-message-renderer[price-level="1"] #content{
+  background-color:#81cfef!Important;
+}
+yt-live-chat-membership-item-renderer {
+  min-height: 30px!Important;
+  background-color:#b8f3ff!Important;
+}
+yt-live-chat-membership-item-renderer::after{
+  content: "✝升天✝";
+  line-height: 26px !important;
+  position: relative;
+  top: 3px;
+}
+yt-live-chat-membership-item-renderer[privilegetype="2"] {
+  background-color:#c9acf9!Important;
+}
+yt-live-chat-membership-item-renderer[privilegetype="1"] {
+  background-color:#ff9fc0!Important;
+}
+
+/* ========== 你的定制覆盖部分 ========== */
+
+/* 普通弹幕 */
+yt-live-chat-text-message-renderer #message {
+  font-size: 72px !important;
+  line-height: 1.2 !important;
+  white-space: normal !important;
+  word-wrap: break-word;
+}
+yt-live-chat-text-message-renderer {
+  background-color: rgba(255, 255, 255, 0) !important; 
+  padding-left: 80px !important;
+}
+yt-live-chat-text-message-renderer::before {
+  width: 54px !important;
+  height: 54px !important;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  position: absolute;
+}
+
+/* 送礼物 */
+yt-live-chat-paid-message-renderer #message {
+  font-size: 48px !important;
+  line-height: 1.2 !important;
+  white-space: normal !important;
+}
+yt-live-chat-paid-message-renderer #content {
+  background-color: rgba(255, 255, 255, 0) !important;
+  padding-left: 80px !important;
+  position: relative;
+}
+yt-live-chat-paid-message-renderer #content::before {
+  content: "";
+  width: 54px !important;
+  height: 54px !important;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  position: absolute;
+}
